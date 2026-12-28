@@ -1,0 +1,14 @@
+{
+  "name": "goldjoz-work-plan-deck",
+  "description": "הופך תוכנית עבודה שנתית למצגת אינטראקטיבית בקובץ HTML אחד שעובד בלי אינטרנט",
+  "owner": {
+    "name": "יוסף גולדנברג"
+  },
+  "plugins": [
+    {
+      "name": "work-plan-deck",
+      "source": "./plugins/work-plan-deck",
+      "description": "הופך תוכנית עבודה שנתית למצגת אינטראקטיבית בקובץ HTML אחד שעובד בלי אינטרנט"
+    }
+  ]
+}
